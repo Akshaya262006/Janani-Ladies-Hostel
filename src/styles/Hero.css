@@ -1,0 +1,45 @@
+.hero{
+    height:90vh;
+    background:linear-gradient(135deg,#0d6efd,#5dade2);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero-content{
+    max-width:800px;
+}
+
+.hero h1{
+    font-size:60px;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:22px;
+    margin-bottom:35px;
+    line-height:1.6;
+}
+
+.hero-buttons button{
+    margin:10px;
+}
+
+@media(max-width:768px){
+
+.hero{
+    height:75vh;
+}
+
+.hero h1{
+    font-size:38px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+}
