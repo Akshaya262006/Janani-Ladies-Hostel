@@ -1,0 +1,67 @@
+.facilities-hero {
+  background: linear-gradient(135deg, #0d6efd 0%, #0a58ca 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.facilities-hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 10%, transparent 10.01%);
+  background-size: 20px 20px;
+  opacity: 0.3;
+  pointer-events: none;
+}
+
+.table {
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.table thead th {
+  background-color: #0d6efd !important;
+  color: white !important;
+  font-weight: 600;
+  border: none;
+  padding: 15px;
+}
+
+.table tbody td {
+  padding: 15px;
+  border-bottom: 1px solid #dee2e6;
+  font-size: 15px;
+}
+
+.table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+  background-color: rgba(13, 110, 253, 0.02);
+}
+
+.table-hover tbody tr:hover {
+  background-color: rgba(13, 110, 253, 0.05);
+  transition: background-color 0.2s ease-in-out;
+}
+
+.facilities-page .card {
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  border-radius: 12px;
+}
+
+.facilities-page .card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(13, 110, 253, 0.1) !important;
+}
+
+@media (max-width: 768px) {
+  .table tbody td, .table thead th {
+    padding: 10px;
+    font-size: 13px;
+  }
+}

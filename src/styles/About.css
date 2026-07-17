@@ -1,0 +1,86 @@
+.about-hero {
+  background: linear-gradient(135deg, #0d6efd 0%, #0a58ca 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.about-hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 10%, transparent 10.01%);
+  background-size: 20px 20px;
+  opacity: 0.3;
+  pointer-events: none;
+}
+
+.about-image-wrapper {
+  overflow: hidden;
+  border: 4px solid #fff;
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.about-image-wrapper:hover {
+  transform: scale(1.02);
+  box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.175) !important;
+}
+
+.about-image {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  display: block;
+}
+
+.value-card {
+  transition: all 0.3s ease;
+  border-radius: 12px;
+}
+
+.value-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(13, 110, 253, 0.1) !important;
+}
+
+.value-icon {
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+.value-card:hover .value-icon {
+  transform: scale(1.2);
+}
+
+.rules-box {
+  background-color: #fff;
+  border: 1px solid #e9ecef;
+  border-radius: 16px;
+  padding: 40px;
+}
+
+.rules-box .badge {
+  font-size: 14px;
+  padding: 8px 12px;
+  width: 32px;
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.rules-box .list-group-item {
+  background-color: transparent;
+  padding-bottom: 15px;
+}
+
+@media (max-width: 991px) {
+  .about-image {
+    height: 300px;
+  }
+  .rules-box {
+    padding: 25px;
+  }
+}
