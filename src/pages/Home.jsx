@@ -1,7 +1,9 @@
 import Hero from "../components/Hero";
-import RoomCard from "../components/RoomCard";
+import RoomCard from "../components/roomCard";
 import FacilityCard from "../components/FacilityCard";
-
+import aboutHostelImg from "../assets/images/single share.jpeg";
+import aboutHostelImc from "../assets/images/double share.jpeg";
+import aboutHostelImv from "../assets/images/triple share.jpeg";
 import "../styles/Home.css";
 
 function Home() {
@@ -44,6 +46,7 @@ function Home() {
           <div className="col-md-4">
 
             <RoomCard
+              image={aboutHostelImg}
               title="Single Room"
               price="5000"
               description="Private room with study table and attached bathroom."
@@ -54,6 +57,7 @@ function Home() {
           <div className="col-md-4">
 
             <RoomCard
+              image={aboutHostelImc}
               title="Double Sharing"
               price="3500"
               description="Comfortable room for two students."
@@ -64,6 +68,7 @@ function Home() {
           <div className="col-md-4">
 
             <RoomCard
+              image={aboutHostelImv}
               title="Triple Sharing"
               price="2800"
               description="Affordable accommodation for students."
