@@ -29,7 +29,7 @@ function About() {
                   <span className="fs-3 me-2">📍</span>
                   <div>
                     <strong>Location</strong>
-                    <p className="text-muted mb-0 small">Ongole, AP</p>
+                    <p className="text-muted mb-0 small">Ongole, AP,523001</p>
                   </div>
                 </div>
               </div>
